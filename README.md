@@ -1,15 +1,16 @@
-# 👋 Hi, I'm Osama Ali
+# 👋 Hi, I'm Osama Aly
 
 <div align="center">
-  
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Java+Backend+Developer;Spring+Boot+Enthusiast;REST+API+Architect;Clean+Code+Advocate)](https://git.io/typing-svg)
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=ISTQB-Certified+Software+Tester;Manual+%26+Automation+Testing;API+Testing+with+Postman;Playwright+%7C+Selenium+%7C+TestNG)](https://git.io/typing-svg)
 
 </div>
 
-💻 **Java Backend Developer | Spring Boot | REST APIs | SQL | Hibernate**
+🧪 **Software Tester | ISTQB CTFL | Manual & Automation Testing | API Testing | Jira**
 
-I'm passionate about building **scalable** and **secure** backend systems using modern Java technologies.  
-I focus on **clean architecture**, **SOLID principles**, and writing **maintainable code** that stands the test of time.
+I'm an **ISTQB-certified Software Tester** with hands-on experience in manual, automated, and API testing for web and mobile applications.
+I focus on **solid test design**, **clear defect reporting**, and **reliable automation** that catches real problems early.
+I come from a Java Spring Boot backend background, which helps me understand how systems work under the hood and test them effectively.
 
 <div align="center">
 
@@ -23,92 +24,118 @@ I focus on **clean architecture**, **SOLID principles**, and writing **maintaina
 
 ## 🛠️ Tech Stack
 
-### Languages & Frameworks
+### Test Automation
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![TestNG](https://img.shields.io/badge/TestNG-FF6C37?style=for-the-badge&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+
+### Languages
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=spring-security&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### Tools & Testing
+### Tools
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 
 ---
 
 ## 🚀 Core Competencies
 
-### 🔗 JPA / Hibernate Advanced Mappings
-```java
-✓ @OneToOne, @OneToMany, @ManyToMany (Uni & Bi-directional)
-✓ Cascade Types & Fetch Strategies (Eager & Lazy)
-✓ Entity Relationships & Transaction Management
-✓ Custom Queries with JPQL & Criteria API
+### 🧾 Manual Testing & Test Design
+```text
+✓ Test case design: positive, negative, boundary, and exploratory scenarios
+✓ System, Integration, and Regression testing
+✓ Requirement analysis and acceptance-criteria mapping
+✓ Agile / Scrum teams
 ```
 
-### 🔐 Spring Security
-```java
-✓ Role-Based Authentication & Authorization (RBAC)
-✓ JWT Token Authentication
-✓ In-Memory & JDBC-Based User Details
-✓ Method-Level Security with @PreAuthorize & @Secured
+### 🐞 Defect Management
+```text
+✓ Structured defect reporting and tracking in Jira
+✓ Root-cause analysis of software defects
+✓ Full defect lifecycle management with development teams
+✓ Clear progress reporting to client stakeholders
 ```
 
-### 🌐 REST API Development
-```java
-✓ RESTful API Design & Best Practices
-✓ CRUD Operations with Spring Data JPA
-✓ Global Exception Handling with @ControllerAdvice
-✓ Request/Response Validation with Bean Validation
-✓ API Documentation & Testing with Postman
+### 🤖 Test Automation
+```text
+✓ UI automation with Playwright (TypeScript) and Selenium WebDriver (Java)
+✓ Page Object Model and reusable helpers
+✓ Data-driven testing with TestNG DataProviders and Apache POI
+✓ HTML reporting with ExtentReports, including failure screenshots
+✓ AI-assisted test automation
 ```
 
-### 🏗️ Software Architecture & Design
-```java
-✓ Dependency Injection & Inversion of Control (IoC)
-✓ SOLID Principles & Design Patterns
-✓ Layered Architecture (Controller, Service, Repository)
-✓ DTO Pattern for Data Transfer
+### 🌐 API Testing
+```text
+✓ RESTful API validation in Postman
+✓ Status codes, payload structure, and response data integrity checks
 ```
+
+---
 
 ## 🏆 Featured Projects
 
-### 🛒 [E-commerce Application](https://github.com/OsamaAli12353/E-commerce)
-A full-featured e-commerce platform with JWT authentication, product management, and transaction tracking.
-- **Tech:** Spring Boot, Spring Security, JWT, JPA, MySQL
-- **Features:** Role-based access control, RESTful APIs, Secure transactions
+### 🛒 Guest Cart Test Suite
+**Tech:** Playwright, TypeScript
+- Manual test cases for a guest shopping-cart user story on the nopCommerce demo store, mapped to six acceptance criteria
+- Automated cart flows: add products, repeat add, quantity update, removal, invalid discount code, cart persistence after refresh
+- Reusable helpers and integer-cent price calculations to verify totals independently, with isolated browser contexts
 
-### 📚 [More Projects Coming Soon...]
-Currently working on exciting backend projects showcasing advanced Spring Boot features!
+### 🧪 E-Commerce Test Automation Framework
+**Tech:** Java, Selenium, TestNG, Maven
+- End-to-end web automation framework built with the Page Object Model
+- Automated account creation, search, filters, cart, and checkout on Saucedemo / OpenCart
+- Data-driven tests and interactive ExtentReports with full-page failure screenshots
+
+### 📱 Jenne Mobile App (E-commerce)
+**Tech:** Manual Testing, API Testing, Postman, Jira
+- 29+ screens tested end to end with 95% feature coverage, using 300+ test cases
+- 100+ defects logged and tracked in Jira, with regression runs across release cycles
+
+> 🔗 Browse the code in my [repositories](https://github.com/OsamaAli12353?tab=repositories).
+
+---
+
+## 💼 Experience
+
+- **Software Tester @ METI** (Jul 2026 – Present): validating complex vehicle system behavior against technical specifications
+- **Software Tester Trainee @ AIM Tech** (Jul 2025 – Sep 2025): system, integration, and regression testing on web and Android
+
+## 🎓 Certification & Education
+
+- 🏅 **ISTQB Certified Tester, Foundation Level (CTFL)**, Nov 2026
+- 🎓 B.Sc. Computer and Information Science, Ain Shams University (2020 – 2024)
 
 ---
 
 ## 📈 What I'm Currently Working On
 
-- 🔨 Building enterprise-level Spring Boot applications
-- 📖 Learning Spring AOP (Aspect Oriented Programming)
-- 🚀 Exploring Spring Cloud and Microservices Architecture
-- 🧪 Mastering Test-Driven Development (TDD)
+- 🔨 Expanding my Playwright and TypeScript automation skills
+- 🌐 Building out API test coverage
+- 🤖 Exploring AI-assisted test automation
+- 📖 Deepening my testing knowledge beyond the ISTQB Foundation Level
 
 ---
 
 ## 💡 Philosophy
 
-> *"Code is like humor — when you have to explain it, it's bad."*   * Cory House*
+> *"Quality is not an act, it is a habit."* — Aristotle (commonly attributed)
 
-I believe in writing **self-documenting code** that is:
-- ✨ **Clean** - Easy to read and understand
-- 🔒 **Secure** - Following security best practices
-- 🎯 **Efficient** - Optimized for performance
-- 🧪 **Testable** - Covered with comprehensive tests
-- 📚 **Maintainable** - Easy to modify and extend
+I believe good testing is:
+- 🎯 **Risk-focused**: test what matters most first
+- 🔍 **Thorough**: positive, negative, and exploratory coverage
+- 📝 **Clear**: bug reports a developer can act on immediately
+- 🔁 **Repeatable**: automated where it pays off
+- 🤝 **Collaborative**: working closely with developers and stakeholders
 
 ---
 
@@ -125,8 +152,8 @@ I believe in writing **self-documenting code** that is:
 ---
 
 <div align="center">
-  
-### 🌟 Thanks for visiting my profile! Feel free to explore my repositories and reach out if you'd like to collaborate!
+
+### 🌟 Thanks for visiting my profile! Feel free to explore my repositories and reach out.
 
 ![Snake animation](https://github.com/OsamaAli12353/OsamaAli12353/blob/output/github-contribution-grid-snake.svg)
 
